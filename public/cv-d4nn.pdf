@@ -1,0 +1,64 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 2141 >>
+stream
+0.02 0.02 0.02 rg 0 0 595 842 re f
+0.957 0.957 0.945 rg 0 720 595 122 re f
+BT /F1 46 Tf 0.02 0.02 0.02 rg 48 774 Td (D4NN) Tj ET
+BT /F2 13 Tf 0.02 0.02 0.02 rg 50 752 Td (FULL STACK DEVELOPER & CREATIVE ENGINEER) Tj ET
+BT /F2 10 Tf 0.02 0.02 0.02 rg 400 774 Td (CV - PLACEHOLDER) Tj ET
+BT /F1 20 Tf 0.957 0.957 0.945 rg 48 660 Td (Curriculum Vitae) Tj ET
+BT /F2 12 Tf 0.62 0.62 0.6 rg 48 632 Td (This PDF is a placeholder shipped with the portfolio template.) Tj ET
+BT /F2 12 Tf 0.62 0.62 0.6 rg 48 612 Td (Replace public/cv-d4nn.pdf with your real CV before publishing.) Tj ET
+0.32 0.32 0.3 RG 0.8 w 48 585 m 547 585 l S
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 550 Td (NAME) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 550 Td (D4NN) Tj ET
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 516 Td (ROLE) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 516 Td (Full Stack Developer & Creative Engineer) Tj ET
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 482 Td (LOCATION) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 482 Td (Indonesia - Remote Worldwide \(GMT+7\)) Tj ET
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 448 Td (EMAIL) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 448 Td (hello@d4nn.dev) Tj ET
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 414 Td (WEBSITE) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 414 Td (https://d4nn.dev) Tj ET
+BT /F2 9 Tf 0.45 0.45 0.43 rg 48 380 Td (FOCUS) Tj ET
+BT /F1 13 Tf 0.957 0.957 0.945 rg 180 380 Td (Web Apps, SaaS, AI Integration, Creative Development) Tj ET
+0.32 0.32 0.3 RG 0.8 w 48 340 m 547 340 l S
+BT /F1 15 Tf 0.957 0.957 0.945 rg 48 308 Td (Checklist before publishing) Tj ET
+BT /F2 11 Tf 0.62 0.62 0.6 rg 48 278 Td (1. Replace this placeholder with a real PDF \(max ~2 MB\).) Tj ET
+BT /F2 11 Tf 0.62 0.62 0.6 rg 48 252 Td (2. Update identity, socials, and project links in shared/site-content.json.) Tj ET
+BT /F2 11 Tf 0.62 0.62 0.6 rg 48 226 Td (3. Replace testimonial, service package, and pricing placeholders in src/lib/site.ts.) Tj ET
+BT /F2 11 Tf 0.62 0.62 0.6 rg 48 200 Td (4. Set ADMIN_KEY, SITE_URL, and cookie security env vars for production.) Tj ET
+BT /F2 9 Tf 0.4 0.4 0.38 rg 48 60 Td (D4NN - PORTFOLIO TEMPLATE / GENERATED PLACEHOLDER) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000332 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2595
+%%EOF

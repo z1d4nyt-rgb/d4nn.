@@ -1,0 +1,61 @@
+# Production deployment on a VPS: app (GHCR image) + Caddy (auto HTTPS).
+#
+# Files on the server (next to this compose file):
+#   .env               -> SITE_DOMAIN, GHCR_IMAGE, IMAGE_TAG (compose interpolation)
+#   .env.production    -> ADMIN_KEY, SITE_URL, COOKIE_SECURE, etc. (app environment)
+#
+# Usage:
+#   docker compose -f docker-compose.prod.yml pull
+#   docker compose -f docker-compose.prod.yml up -d
+#
+# See docs/DEPLOY.md for the complete guide.
+
+services:
+  app:
+    image: ${GHCR_IMAGE:?Set GHCR_IMAGE di .env, contoh ghcr.io/user/d4nn-portfolio}:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    env_file:
+      - .env.production
+    environment:
+      NODE_ENV: production
+      PORT: 8787
+      DB_PATH: /app/server/data/portfolio.db
+      BACKUP_DIR: /app/server/data/backups
+    expose:
+      - "8787"
+    volumes:
+      - d4nn_data:/app/server/data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8787/api/health').then((res) => { if (!res.ok) process.exit(1); }).catch(() => process.exit(1));",
+        ]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?Set SITE_DOMAIN di .env, contoh d4nn.dev}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  d4nn_data:
+  caddy_data:
+  caddy_config:

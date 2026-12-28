@@ -1,0 +1,29 @@
+# Local / single-container deployment.
+# Usage:
+#   cp .env.example .env   # then set a strong ADMIN_KEY
+#   docker compose up -d --build
+#
+# For a VPS with a domain + automatic HTTPS (Caddy), use docker-compose.prod.yml.
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: d4nn-portfolio:local
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8787}:8787"
+    environment:
+      NODE_ENV: production
+      PORT: 8787
+      DB_PATH: /app/server/data/portfolio.db
+      BACKUP_DIR: /app/server/data/backups
+      BACKUP_KEEP: ${BACKUP_KEEP:-14}
+      ADMIN_KEY: ${ADMIN_KEY:?Set ADMIN_KEY yang kuat di file .env}
+      SITE_URL: ${SITE_URL:-http://localhost:8787}
+    volumes:
+      - d4nn_data:/app/server/data
+
+volumes:
+  d4nn_data:

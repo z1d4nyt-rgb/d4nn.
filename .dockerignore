@@ -1,0 +1,45 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+coverage
+*.tsbuildinfo
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Runtime data & backups (never bake into the image)
+server/data
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+
+# Tests & reports
+tests
+test-results
+playwright-report
+blob-report
+.nyc_output
+
+# Tooling / VCS / docs
+.git
+.gitignore
+.github
+.vscode
+.idea
+docs
+README.md
+playwright.config.ts
+vitest.config.js
+
+# Unrelated folders in the working directory
+wifi-dashboard
+Portofolio gwh
+
+# OS noise
+.DS_Store
+Thumbs.db

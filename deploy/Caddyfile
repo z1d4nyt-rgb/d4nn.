@@ -1,0 +1,26 @@
+# Caddy reverse proxy for D4NN® Portfolio.
+# Caddy automatically provisions and renews TLS certificates for SITE_DOMAIN.
+# The app trusts one proxy hop (Express `trust proxy`), so req.secure and the
+# Secure admin cookie work automatically behind Caddy.
+
+{$SITE_DOMAIN} {
+	encode zstd gzip
+
+	header {
+		-Server
+		Strict-Transport-Security "max-age=15552000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+
+	reverse_proxy app:8787 {
+		health_uri /api/health
+		health_interval 30s
+		health_timeout 5s
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

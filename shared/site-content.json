@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "name": "D4NN",
+    "role": "Full Stack Developer & Creative Engineer",
+    "email": "hello@d4nn.dev",
+    "location": "Indonesia",
+    "socials": [
+      { "label": "GitHub", "href": "https://github.com/d4nn" },
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/d4nn" },
+      { "label": "X / Twitter", "href": "https://x.com/d4nn" },
+      { "label": "Email", "href": "mailto:hello@d4nn.dev" }
+    ]
+  },
+  "availability": {
+    "open": true,
+    "label": "Open for projects — 2027",
+    "closedLabel": "Sedang tidak menerima proyek baru"
+  },
+  "projectCategories": ["Web App", "SaaS", "AI", "Open Source"],
+  "projectVisuals": [
+    { "value": "commerce", "label": "Commerce storefront" },
+    { "value": "dashboard", "label": "Analytics dashboard" },
+    { "value": "ai", "label": "AI workspace" },
+    { "value": "finance", "label": "Finance / ledger" },
+    { "value": "devtool", "label": "Developer CLI" },
+    { "value": "studio", "label": "Creative studio" }
+  ],
+  "projectTypes": [
+    "Website / Web App",
+    "SaaS Product",
+    "AI Integration",
+    "E-commerce",
+    "Creative & Motion",
+    "Lainnya"
+  ],
+  "budgets": ["< Rp10jt", "Rp10jt - Rp30jt", "Rp30jt - Rp75jt", "> Rp75jt", "Belum tahu"],
+  "faq": [
+    {
+      "question": "Layanan apa saja yang bisa Anda kerjakan?",
+      "answer": "Saya menangani pembuatan website dan web app dari nol, pengembangan SaaS/MVP, integrasi AI, optimasi performa, hingga perawatan jangka panjang. Bisa mulai dari desain antarmuka sampai backend dan deployment."
+    },
+    {
+      "question": "Berapa lama satu proyek biasanya dikerjakan?",
+      "answer": "Landing page atau company profile biasanya 1–3 minggu. Web app atau MVP SaaS rata-rata 6–12 minggu tergantung kompleksitas fitur. Timeline detail akan disepakati setelah sesi discovery."
+    },
+    {
+      "question": "Bagaimana estimasi biaya proyek?",
+      "answer": "Biaya dihitung berdasarkan lingkup fitur, kompleksitas integrasi, dan target waktu. Setelah diskusi awal, Anda akan menerima proposal dengan rincian paket, estimasi biaya, dan tahapan pembayaran."
+    },
+    {
+      "question": "Teknologi apa yang biasa Anda gunakan?",
+      "answer": "Stack utama saya adalah TypeScript, React, Node.js/Express, SQLite/PostgreSQL, dan Docker. Untuk proyek tertentu saya juga memakai Next.js, Redis, serta layanan cloud seperti Vercel, Fly.io, atau VPS sendiri."
+    },
+    {
+      "question": "Apakah bisa bekerja sama secara remote?",
+      "answer": "Tentu. Saya berbasis di Indonesia (GMT+7) dan sudah terbiasa berkolaborasi remote dengan tim maupun klien dari zona waktu lain. Komunikasi dilakukan lewat pesan rutin dan sesi review berkala."
+    },
+    {
+      "question": "Apakah proyek saya mendapat garansi setelah rilis?",
+      "answer": "Ya. Setiap proyek mendapat masa pemantauan dan perbaikan bug setelah launch. Untuk kebutuhan pengembangan berkelanjutan, tersedia paket retainer bulanan."
+    }
+  ]
+}

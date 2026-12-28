@@ -1,0 +1,1012 @@
+/* ==========================================================================
+   D4NN® — Generative project visuals, part 2 (AI, Finance, Devtool, Studio)
+   ========================================================================== */
+
+/* ==========================================================================
+   03 — AI (ECHO)
+   ========================================================================== */
+.v-ai {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  background: #070707;
+}
+
+.v-ai__side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  flex-shrink: 0;
+  width: 31%;
+  max-width: 19em;
+  min-width: 11em;
+  padding: 1.2em 1.1em;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+  background: #0b0b0b;
+}
+
+.v-ai__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1em;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.v-ai__brand i {
+  font-style: normal;
+  font-size: 0.9em;
+}
+
+.v-ai__new {
+  padding: 0.62em 0.65em;
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+  border-radius: 0.5em;
+  font-family: var(--font-mono);
+  font-size: 0.55em;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  color: rgba(244, 244, 241, 0.76);
+}
+
+.v-ai__threads {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.v-ai__threads span {
+  overflow: hidden;
+  padding: 0.58em 0.65em;
+  border-radius: 0.5em;
+  font-size: 0.64em;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.54);
+}
+
+.v-ai__threads span.is-on {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--white);
+}
+
+.v-ai__count {
+  margin-top: auto;
+  padding-top: 0.4em;
+  font-family: var(--font-mono);
+  font-size: 0.47em;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  color: rgba(244, 244, 241, 0.42);
+}
+
+.v-ai__chat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+  flex: 1;
+  min-width: 0;
+  padding: 1.1em 1.25em;
+}
+
+.v-ai__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+  font-family: var(--font-mono);
+  font-size: 0.5em;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.5);
+}
+
+.v-ai__model {
+  padding: 0.42em 0.65em;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  letter-spacing: 0.08em;
+  color: rgba(244, 244, 241, 0.8);
+}
+
+.v-ai__msgs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.7em;
+  flex: 1;
+  min-height: 0;
+  padding-block: 0.5em;
+  font-size: 0.72em;
+  line-height: 1.55;
+}
+
+.v-ai__msg--user {
+  align-self: flex-end;
+  max-width: 82%;
+  padding: 0.62em 0.9em;
+  border-radius: 0.95em 0.95em 0.18em 0.95em;
+  background: var(--white);
+  color: var(--black);
+  font-weight: 500;
+}
+
+.v-ai__msg--bot {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6em;
+}
+
+.v-ai__msg--bot > div {
+  min-width: 0;
+}
+
+.v-ai__avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.1em;
+  height: 2.1em;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: #161616;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92em;
+  line-height: 1;
+  color: var(--white);
+}
+
+.v-ai__msg--bot p {
+  padding: 0.75em 0.95em;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0.2em 0.95em 0.95em 0.95em;
+  background: rgba(255, 255, 255, 0.055);
+  color: rgba(244, 244, 241, 0.88);
+}
+
+.v-ai__msg--bot mark {
+  padding-bottom: 1px;
+  background: none;
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.v-ai__source {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45em;
+  margin-top: 0.55em;
+  padding-left: 0.2em;
+  font-family: var(--font-mono);
+  font-size: 0.74em;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: rgba(244, 244, 241, 0.46);
+}
+
+.v-ai__source i {
+  padding: 0.18em 0.55em;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  font-style: normal;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.82);
+}
+
+.v-ai__typing {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  min-width: 0;
+}
+
+.v-ai__typing small {
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 0.48em;
+  letter-spacing: 0.03em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.45);
+}
+
+.v-ai__wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.16em;
+  flex-shrink: 0;
+  height: 1.8em;
+}
+
+.v-ai__wave i {
+  display: block;
+  width: 0.2em;
+  height: var(--h, 50%);
+  border-radius: 999px;
+  background: rgba(244, 244, 241, 0.82);
+  transform-origin: center;
+  animation: vWave 1s ease-in-out infinite alternate;
+  animation-delay: calc(var(--i) * -0.06s);
+}
+
+@keyframes vWave {
+  from {
+    transform: scaleY(0.32);
+    opacity: 0.45;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.v-ai__input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+  padding: 0.42em 0.42em 0.42em 0.95em;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.66em;
+  color: rgba(244, 244, 241, 0.5);
+}
+
+.v-ai__input span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.v-ai__input b {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.1em;
+  height: 2.1em;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--black);
+  font-weight: 700;
+  line-height: 1;
+}
+
+@container (max-width: 470px) {
+  .v-ai__side {
+    display: none;
+  }
+
+  .v-ai__chat {
+    padding: 0.95em 1em;
+  }
+}
+
+/* ==========================================================================
+   04 — Finance (LEDGER.)
+   ========================================================================== */
+.v-fin {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 1.3em;
+  padding: 1.3em 1.5em;
+  background:
+    radial-gradient(90% 80% at 14% 8%, rgba(255, 255, 255, 0.07), transparent 55%),
+    #070707;
+}
+
+.v-fin__left {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.v-fin__balance {
+  display: block;
+  margin-top: 0.35em;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.42em, 3.9cqw, 2.1em);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+
+.v-fin__delta {
+  display: inline-block;
+  margin-top: 0.45em;
+  font-family: var(--font-mono);
+  font-size: 0.58em;
+  letter-spacing: 0.02em;
+  color: rgba(244, 244, 241, 0.68);
+}
+
+.v-fin__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 19em;
+  aspect-ratio: 1.6;
+  margin-top: auto;
+  overflow: hidden;
+  padding: 1em 1.05em;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 0.95em;
+  background: linear-gradient(140deg, #282826 0%, #10100f 48%, #1a1a19 100%);
+  box-shadow:
+    0 1.2em 2.4em rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.v-fin__card-top,
+.v-fin__card-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+  white-space: nowrap;
+}
+
+.v-fin__card-top b {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.82em;
+  letter-spacing: 0.05em;
+}
+
+.v-fin__card-top span,
+.v-fin__card-bottom {
+  font-family: var(--font-mono);
+  font-size: 0.52em;
+  letter-spacing: 0.1em;
+  color: rgba(244, 244, 241, 0.64);
+}
+
+.v-fin__card-bottom {
+  letter-spacing: 0.13em;
+  color: rgba(244, 244, 241, 0.52);
+}
+
+.v-fin__chip {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 0.22em;
+}
+
+.v-fin__chip i {
+  width: 1.5em;
+  height: 1.05em;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 0.24em;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.03));
+}
+
+.v-fin__chip i:nth-child(2) {
+  width: 0.8em;
+}
+
+.v-fin__shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.19) 46%, transparent 58%);
+  transform: translateX(-120%);
+  animation: vCardShine 5.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes vCardShine {
+  0%,
+  52% {
+    transform: translateX(-120%);
+  }
+  86%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+.v-fin__right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7em;
+  flex: 1;
+  min-width: 0;
+}
+
+.v-fin__panel {
+  position: relative;
+  overflow: hidden;
+  padding: 0.75em 0.85em 0.55em;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 0.75em;
+  background: rgba(255, 255, 255, 0.028);
+}
+
+.v-fin__panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+  white-space: nowrap;
+}
+
+.v-fin__panel-head b {
+  font-family: var(--font-mono);
+  font-size: 0.64em;
+  font-weight: 600;
+}
+
+.v-fin__spark {
+  width: 100%;
+  height: 4.2em;
+  margin-top: 0.45em;
+  overflow: visible;
+}
+
+.v-fin__line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.35));
+  animation: vDash 5.6s var(--ease) 0.4s infinite;
+}
+
+.v-fin__txs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45em;
+}
+
+.v-fin__tx {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.5em 0.55em;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0.65em;
+  background: rgba(255, 255, 255, 0.022);
+}
+
+.v-fin__ico {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2em;
+  height: 2em;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 0.62em;
+  font-style: normal;
+  line-height: 1;
+  color: var(--white);
+}
+
+.v-fin__tx > span {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08em;
+  flex: 1;
+  min-width: 0;
+}
+
+.v-fin__tx b {
+  overflow: hidden;
+  font-size: 0.68em;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.92);
+}
+
+.v-fin__tx small {
+  overflow: hidden;
+  font-size: 0.52em;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.45);
+}
+
+.v-fin__tx > em {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.56em;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.62);
+}
+
+.v-fin__tx > em.is-plus {
+  color: #ffffff;
+}
+
+@container (max-width: 440px) {
+  .v-fin {
+    gap: 0.9em;
+    padding: 1.05em 1.05em;
+  }
+
+  .v-fin__tx {
+    gap: 0.45em;
+    padding: 0.42em 0.45em;
+  }
+
+  .v-fin__ico {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   05 — Devtool (ORBIT)
+   ========================================================================== */
+.v-dev {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 1.5em;
+  background-color: #070707;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.4px);
+  background-size: 2.2em 2.2em;
+}
+
+.v-dev__bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 8.5em;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.085);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.v-dev__window {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 34em);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 0.9em;
+  background: rgba(8, 8, 8, 0.92);
+  box-shadow:
+    0 1.6em 3em rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.v-dev__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  padding: 0.72em 0.95em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  font-family: var(--font-mono);
+  font-size: 0.58em;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.46);
+}
+
+.v-dev__dots {
+  display: inline-flex;
+  gap: 0.4em;
+  flex-shrink: 0;
+}
+
+.v-dev__dots i {
+  width: 0.72em;
+  height: 0.72em;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+}
+
+.v-dev__dots i:first-child {
+  background: var(--white);
+  border-color: var(--white);
+}
+
+.v-dev__bar > span:nth-child(2) {
+  flex: 1;
+  text-align: center;
+  color: rgba(244, 244, 241, 0.65);
+}
+
+.v-dev__body {
+  padding: 0.95em 1.1em 1.05em;
+  font-family: var(--font-mono);
+  font-size: 0.66em;
+  line-height: 1.95;
+  color: rgba(244, 244, 241, 0.78);
+}
+
+.v-dev__body p {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.v-dev__body p > i {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.v-dev__body p > b {
+  flex-shrink: 0;
+  font-weight: 600;
+  color: rgba(244, 244, 241, 0.6);
+}
+
+.v-dev__body p.is-dim {
+  color: rgba(244, 244, 241, 0.52);
+}
+
+.v-dev__body p.is-dim em,
+.v-dev__body p.is-ok {
+  font-style: normal;
+  color: var(--white);
+}
+
+.v-dev__body p.is-ok b {
+  color: var(--white);
+}
+
+.v-dev__caret {
+  display: inline-block;
+  width: 0.55em;
+  height: 1.05em;
+  background: var(--white);
+  animation: vCaret 1.05s steps(2) infinite;
+}
+
+.v-dev__progress {
+  height: 2px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.v-dev__progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--white);
+  transform-origin: 0 50%;
+  animation: vProgress 4.4s var(--ease-io) infinite;
+}
+
+@keyframes vProgress {
+  0% {
+    transform: scaleX(0);
+  }
+  58%,
+  86% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.v-dev__badge {
+  position: absolute;
+  top: 1.3em;
+  right: 1.2em;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12em;
+  padding: 0.55em 0.75em;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 0.7em;
+  background: rgba(10, 10, 10, 0.94);
+  box-shadow: 0 0.7em 1.6em rgba(0, 0, 0, 0.5);
+  transform: rotate(3deg);
+  white-space: nowrap;
+}
+
+.v-dev__badge b {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05em;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.v-dev__badge span {
+  font-family: var(--font-mono);
+  font-size: 0.46em;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  color: rgba(244, 244, 241, 0.6);
+}
+
+.v-dev__chip {
+  position: absolute;
+  z-index: 2;
+  padding: 0.45em 0.72em;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 0.5em;
+  background: rgba(10, 10, 10, 0.94);
+  box-shadow: 0 0.6em 1.4em rgba(0, 0, 0, 0.45);
+  font-family: var(--font-mono);
+  font-size: 0.55em;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.72);
+}
+
+.v-dev__chip--a {
+  left: 1.2em;
+  bottom: 2em;
+  transform: rotate(-4deg);
+}
+
+.v-dev__chip--b {
+  right: 1.4em;
+  bottom: 2.6em;
+  transform: rotate(2deg);
+}
+
+@container (max-width: 460px) {
+  .v-dev {
+    padding: 0.9em;
+  }
+
+  .v-dev__chip {
+    display: none;
+  }
+
+  .v-dev__badge {
+    top: 0.7em;
+    right: 0.7em;
+  }
+
+  .v-dev__body {
+    font-size: 0.6em;
+    line-height: 1.85;
+  }
+}
+
+/* ==========================================================================
+   06 — Studio (NOIR)
+   ========================================================================== */
+.v-studio {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #050505;
+}
+
+.v-studio__poster {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  padding: 1.25em 1.6em 1em;
+  background: radial-gradient(85% 95% at 72% 8%, rgba(255, 255, 255, 0.11), transparent 58%);
+}
+
+.v-studio__top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  font-family: var(--font-mono);
+  font-size: 0.52em;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.72);
+}
+
+.v-studio__giant {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  padding-right: 0.04em;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(5.2em, 15.5cqw, 11em);
+  line-height: 0.8;
+  letter-spacing: -0.075em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v-studio__giant span {
+  display: inline-block;
+}
+
+.v-studio__outline {
+  color: transparent;
+  -webkit-text-stroke: max(1.5px, 0.018em) rgba(244, 244, 241, 0.9);
+  paint-order: stroke fill;
+}
+
+.v-studio__mid {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 0.3em 0 0.9em;
+  font-family: var(--font-mono);
+  font-size: 0.55em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.62);
+}
+
+.v-studio__foot {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding-top: 0.85em;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: var(--font-mono);
+  font-size: 0.48em;
+  font-weight: 500;
+  letter-spacing: 0.17em;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: rgba(244, 244, 241, 0.45);
+}
+
+.v-studio__disc {
+  position: absolute;
+  top: 50%;
+  right: clamp(1.2em, 8%, 4.5em);
+  z-index: 2;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  width: 9.6em;
+  height: 9.6em;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow:
+    0 0 0 0.45em rgba(255, 255, 255, 0.07),
+    0 0.8em 2em rgba(0, 0, 0, 0.5);
+  color: var(--black);
+  font-family: var(--font-mono);
+  font-size: 0.74em;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-align: center;
+  transform: rotate(-10deg);
+  animation: vDiscSpin 24s linear infinite;
+}
+
+.v-studio__disc i {
+  margin-top: 0.12em;
+  font-size: 1.3em;
+  font-style: normal;
+  line-height: 1;
+}
+
+@keyframes vDiscSpin {
+  from {
+    transform: rotate(-10deg);
+  }
+  to {
+    transform: rotate(350deg);
+  }
+}
+
+.v-studio__ring {
+  position: absolute;
+  top: -13em;
+  right: -13em;
+  width: 36em;
+  height: 36em;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.v-studio__ring::before {
+  content: '';
+  position: absolute;
+  inset: 3.2em;
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.v-studio__strip {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 0.95em 1.7em;
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.68em;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v-studio__strip i {
+  flex-shrink: 0;
+  font-size: 0.62em;
+  font-style: normal;
+}
+
+@container (max-width: 460px) {
+  .v-studio__poster {
+    padding: 1em 1.1em 0.85em;
+  }
+
+  .v-studio__strip {
+    padding-inline: 1.1em;
+  }
+
+  .v-studio__disc {
+    right: 1em;
+  }
+}
